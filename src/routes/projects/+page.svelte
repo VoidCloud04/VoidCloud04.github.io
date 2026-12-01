@@ -26,12 +26,6 @@
             href: "/WebAccessibility-LLMs",
             pinned: false
         },
-        {
-            name: "Web Accessibility & LLMs",
-            desc: "University project analyzing how LLMs build accessible web interfaces by default",
-            href: "/WebAccessibility-LLMs",
-            pinned: false
-        }
     ]
 
     const pinnedProjects = projects.filter((item) => item.pinned)
